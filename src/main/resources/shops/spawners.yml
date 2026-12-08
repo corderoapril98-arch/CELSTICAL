@@ -1,0 +1,89 @@
+rows: 3
+pages: 1
+auto-slots: "9-17"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜѕ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  spawner:
+    material: SPAWNER
+    price: 500000
+    page: 1
+    slot: 9
+    amount: 1
+
+  zombie-spawn-egg:
+    material: ZOMBIE_SPAWN_EGG
+    price: 20000
+    page: 1
+    slot: 10
+    amount: 1
+
+  skeleton-spawn-egg:
+    material: SKELETON_SPAWN_EGG
+    price: 20000
+    page: 1
+    slot: 11
+    amount: 1
+
+  creeper-spawn-egg:
+    material: CREEPER_SPAWN_EGG
+    price: 25000
+    page: 1
+    slot: 12
+    amount: 1
+
+  blaze-spawn-egg:
+    material: BLAZE_SPAWN_EGG
+    price: 40000
+    page: 1
+    slot: 13
+    amount: 1
+
+  spider-spawn-egg:
+    material: SPIDER_SPAWN_EGG
+    price: 15000
+    page: 1
+    slot: 14
+    amount: 1
+
+  enderman-spawn-egg:
+    material: ENDERMAN_SPAWN_EGG
+    price: 35000
+    page: 1
+    slot: 15
+    amount: 1
+
+  pig-spawn-egg:
+    material: PIG_SPAWN_EGG
+    price: 5000
+    page: 1
+    slot: 16
+    amount: 1
+
+  cow-spawn-egg:
+    material: COW_SPAWN_EGG
+    price: 5000
+    page: 1
+    slot: 17
+    amount: 1
+

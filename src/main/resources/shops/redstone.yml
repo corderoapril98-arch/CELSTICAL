@@ -1,0 +1,89 @@
+rows: 3
+pages: 1
+auto-slots: "9-17"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜѕ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  redstone:
+    material: REDSTONE
+    price: 20
+    page: 1
+    slot: 9
+    amount: 1
+
+  repeater:
+    material: REPEATER
+    price: 60
+    page: 1
+    slot: 10
+    amount: 1
+
+  comparator:
+    material: COMPARATOR
+    price: 100
+    page: 1
+    slot: 11
+    amount: 1
+
+  piston:
+    material: PISTON
+    price: 80
+    page: 1
+    slot: 12
+    amount: 1
+
+  sticky-piston:
+    material: STICKY_PISTON
+    price: 120
+    page: 1
+    slot: 13
+    amount: 1
+
+  observer:
+    material: OBSERVER
+    price: 100
+    page: 1
+    slot: 14
+    amount: 1
+
+  dispenser:
+    material: DISPENSER
+    price: 100
+    page: 1
+    slot: 15
+    amount: 1
+
+  dropper:
+    material: DROPPER
+    price: 80
+    page: 1
+    slot: 16
+    amount: 1
+
+  redstone-torch:
+    material: REDSTONE_TORCH
+    price: 25
+    page: 1
+    slot: 17
+    amount: 1
+

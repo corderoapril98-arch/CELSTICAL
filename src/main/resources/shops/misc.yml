@@ -1,0 +1,89 @@
+rows: 3
+pages: 1
+auto-slots: "9-17"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜѕ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  name-tag:
+    material: NAME_TAG
+    price: 500
+    page: 1
+    slot: 9
+    amount: 1
+
+  lead:
+    material: LEAD
+    price: 100
+    page: 1
+    slot: 10
+    amount: 1
+
+  saddle:
+    material: SADDLE
+    price: 1000
+    page: 1
+    slot: 11
+    amount: 1
+
+  bell:
+    material: BELL
+    price: 600
+    page: 1
+    slot: 12
+    amount: 1
+
+  compass:
+    material: COMPASS
+    price: 200
+    page: 1
+    slot: 13
+    amount: 1
+
+  clock:
+    material: CLOCK
+    price: 200
+    page: 1
+    slot: 14
+    amount: 1
+
+  spyglass:
+    material: SPYGLASS
+    price: 400
+    page: 1
+    slot: 15
+    amount: 1
+
+  firework-rocket:
+    material: FIREWORK_ROCKET
+    price: 150
+    page: 1
+    slot: 16
+    amount: 1
+
+  ender-eye:
+    material: ENDER_EYE
+    price: 400
+    page: 1
+    slot: 17
+    amount: 1
+

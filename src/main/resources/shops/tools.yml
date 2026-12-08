@@ -1,0 +1,89 @@
+rows: 3
+pages: 1
+auto-slots: "9-17"                 # slots used by /addhanditem (first free slot / page is picked automatically)
+
+back-button:
+  displayname: '&#FF0000ʙᴀᴄᴋ'
+  material: RED_STAINED_GLASS_PANE
+  slot: 18
+  lore:
+    - '&fClick to return'
+
+icons:
+  previous-page-slot: 18
+  previous-page:
+    material: ARROW
+    displayname: "&#00fc88ᴘʀᴇᴠɪᴏᴜѕ"
+    lore:
+      - "&fClick to go to the previous page"
+  next-page-slot: 26
+  next-page:
+    material: ARROW
+    displayname: "&#00fc88ɴᴇxᴛ"
+    lore:
+      - "&fClick to go to the next page"
+
+items:
+  netherite-pickaxe:
+    material: NETHERITE_PICKAXE
+    price: 15000
+    page: 1
+    slot: 9
+    amount: 1
+
+  diamond-pickaxe:
+    material: DIAMOND_PICKAXE
+    price: 2500
+    page: 1
+    slot: 10
+    amount: 1
+
+  netherite-sword:
+    material: NETHERITE_SWORD
+    price: 15000
+    page: 1
+    slot: 11
+    amount: 1
+
+  diamond-sword:
+    material: DIAMOND_SWORD
+    price: 2000
+    page: 1
+    slot: 12
+    amount: 1
+
+  netherite-axe:
+    material: NETHERITE_AXE
+    price: 15000
+    page: 1
+    slot: 13
+    amount: 1
+
+  diamond-axe:
+    material: DIAMOND_AXE
+    price: 2000
+    page: 1
+    slot: 14
+    amount: 1
+
+  elytra:
+    material: ELYTRA
+    price: 25000
+    page: 1
+    slot: 15
+    amount: 1
+
+  trident:
+    material: TRIDENT
+    price: 10000
+    page: 1
+    slot: 16
+    amount: 1
+
+  fishing-rod:
+    material: FISHING_ROD
+    price: 300
+    page: 1
+    slot: 17
+    amount: 1
+
