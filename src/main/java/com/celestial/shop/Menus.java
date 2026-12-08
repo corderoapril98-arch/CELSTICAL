@@ -268,6 +268,7 @@ public final class Menus {
                 List<String> lore = meta.hasLore() && meta.getLore() != null ? new ArrayList<>(meta.getLore()) : new ArrayList<>();
                 lore.add("");
                 lore.add(Text.color(selected ? "&a▶ Selected &7- click a slot to move it" : "&eLeft click &7to pick up & move"));
+                if (!selected) lore.add(Text.color("&cRight click &7to remove"));
                 meta.setLore(lore);
                 if (selected) meta.setEnchantmentGlintOverride(true);
                 stack.setItemMeta(meta);
@@ -280,6 +281,29 @@ public final class Menus {
         private UUID currentViewer() { return viewer; }
 
         private void handleEdit(Player p, int slot, ShopItem clicked) {
+            if (clickType.isRightClick()) {
+                if (clicked == null) return;
+                if (!p.hasPermission("shop.remove")) {
+                    pl().send(p, "no-permission");
+                    pl().sound(p, "failed-sound");
+                    return;
+                }
+                try {
+                    category.remove(clicked.page(), clicked.slot());
+                    Selection s = SELECTIONS.get(p.getUniqueId());
+                    if (s != null && s.category().equals(category.key()) && s.itemKey().equals(clicked.key())) {
+                        SELECTIONS.remove(p.getUniqueId());
+                    }
+                    pl().sound(p, "decline-sound");
+                    pl().send(p, "edit-removed", "shop", category.key(),
+                            "page", String.valueOf(clicked.page()), "slot", String.valueOf(clicked.slot()));
+                } catch (Exception ex) {
+                    pl().sound(p, "failed-sound");
+                    pl().send(p, "edit-failed", "error", String.valueOf(ex.getMessage()));
+                }
+                openCategory(p, category, page, true);
+                return;
+            }
             if (!clickType.isLeftClick()) return;
             Selection sel = SELECTIONS.get(p.getUniqueId());
             boolean hasSel = sel != null && sel.category().equals(category.key());
